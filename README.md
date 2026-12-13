@@ -14,8 +14,8 @@ Cybersecurity student interested in digital forensics, incident response, and se
 
 Third-year student at SoICT, Hanoi University of Science and Technology.  
 Majoring in Information and Communication Technology.  
-Forensics Lead at BKSEC.  
-Interested in digital forensics, incident response, red teaming, and vulnerability research.
+Interested in digital forensics, incident response, red teaming, and vulnerability research.  
+Forensics Lead at BKSEC.
 
 ## Current focus
 
