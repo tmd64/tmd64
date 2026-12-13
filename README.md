@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="bonjour.gif" width="350" alt="Bonjour" />
+<img src="bonjour.gif" width="400" alt="Bonjour" />
 
 # Minh Duong (tmd64 / md06)
 
