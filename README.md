@@ -8,6 +8,8 @@ Cybersecurity student interested in digital forensics, incident response, and se
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/tmd64.26/)
 ![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white)
 
+[![Hits](https://hits.sh/github.com/teebow1e.svg?style=for-the-badge&label=Total%20View&color=2e91ba)]()
+
 </div>
 
 ## About me
