@@ -33,17 +33,17 @@ Interested in digital forensics, incident response, red teaming, and vulnerabili
 
 | # | Name | Type | Date |
 |---|---|---|---|
-| 1 | [Persistence Ubuntu](https://writeup-cb7.pages.dev/#post/persistence-ubuntu/persistence-ubuntu) | Post | &#8212; |
+| 1 | [Persistence Ubuntu](https://writeup-cb7.pages.dev/#post/persistence-ubuntu/persistence-ubuntu) | Post | 2026-04-22<sup>&#8224;</sup> |
 
 ### Latest HTB
 
 | # | Name | Type | Date |
 |---|---|---|---|
-| 1 | [Alien Cradle](https://writeup-cb7.pages.dev/#post/very-easy/alien-cradle) | HTB Challenge | &#8212; |
-| 2 | [An unsual sighting](https://writeup-cb7.pages.dev/#post/very-easy/an-unsual-sighting) | HTB Challenge | &#8212; |
-| 3 | [Artifact Of Dangerous Sighting](https://writeup-cb7.pages.dev/#post/easy/artifact-of-dangerous-sighting) | HTB Challenge | &#8212; |
-| 4 | [Automation](https://writeup-cb7.pages.dev/#post/easy/automation) | HTB Challenge | &#8212; |
-| 5 | [Binary Badresources](https://writeup-cb7.pages.dev/#post/medium/binary-badresources) | HTB Challenge | &#8212; |
+| 1 | [SaSync](https://writeup-cb7.pages.dev/#post/sherlock/sasync) | HTB Sherlock | 2026-10-25<sup>&#8224;</sup> |
+| 2 | [Pikaptcha](https://writeup-cb7.pages.dev/#post/sherlock/pikaptcha) | HTB Sherlock | 2026-10-23<sup>&#8224;</sup> |
+| 3 | [Kraken](https://writeup-cb7.pages.dev/#post/sherlock/kraken) | HTB Sherlock | 2026-10-22<sup>&#8224;</sup> |
+| 4 | [FortySeven-1](https://writeup-cb7.pages.dev/#post/sherlock/fortyseven-1) | HTB Sherlock | 2026-09-08<sup>&#8224;</sup> |
+| 5 | [Vantage](https://writeup-cb7.pages.dev/#post/sherlock/vantage) | HTB Sherlock | 2026-09-08<sup>&#8224;</sup> |
 
-Entries without a published date are listed alphabetically after dated entries.
+<sup>&#8224;</sup> Date first added to Git; it may differ from the writing date.
 <!-- BLOG-POSTS:END -->
