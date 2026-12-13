@@ -6,7 +6,6 @@ Cybersecurity student interested in digital forensics, incident response, and se
 
 [![Blog](https://img.shields.io/badge/Blog-426a3f?style=flat&logo=rss&logoColor=white)](https://writeup-cb7.pages.dev/)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/tmd64.26/)
-![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white)
 
 </div>
 
