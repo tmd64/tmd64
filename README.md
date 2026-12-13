@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="bonjour.gif" width="220" alt="Bonjour" />
+
 # Minh Duong (tmd64 / md06)
 
 Cybersecurity student interested in digital forensics, incident response, and security research.
