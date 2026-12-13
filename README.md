@@ -35,11 +35,11 @@ Forensics Lead at BKSEC.
 
 | # | Name | Type | Date |
 |---|---|---|---|
-| 1 | [A malware situation](https://writeup-cb7.pages.dev/#post/ttv-bksec-2026/a_malware_situation) | CTF Competition | 2026-12-03<sup>&#8224;</sup> |
-| 2 | [Very Easy Memory Forensics](https://writeup-cb7.pages.dev/#post/ttv-bksec-2026/very-easy-memory-forensics) | CTF Competition | 2026-12-03<sup>&#8224;</sup> |
-| 3 | [Cache Me If U Can](https://writeup-cb7.pages.dev/#post/ttv-bksec-2026/cache_me_if_u_can) | CTF Competition | 2026-12-03<sup>&#8224;</sup> |
-| 4 | [COMfortable exfiltration](https://writeup-cb7.pages.dev/#post/htb-2026/COMfortable-exfiltration) | CTF Competition | 2026-09-08<sup>&#8224;</sup> |
-| 5 | [The Gilded Ghost](https://writeup-cb7.pages.dev/#post/htb-2026/the-gilded-ghost) | CTF Competition | 2026-09-08<sup>&#8224;</sup> |
+| 1 | [A malware situation](https://writeup-cb7.pages.dev/#post/ttv-bksec-2026/a_malware_situation) | CTF Competition | 2026-12-03 |
+| 2 | [Very Easy Memory Forensics](https://writeup-cb7.pages.dev/#post/ttv-bksec-2026/very-easy-memory-forensics) | CTF Competition | 2026-12-03 |
+| 3 | [Cache Me If U Can](https://writeup-cb7.pages.dev/#post/ttv-bksec-2026/cache_me_if_u_can) | CTF Competition | 2026-12-03 |
+| 4 | [COMfortable exfiltration](https://writeup-cb7.pages.dev/#post/htb-2026/COMfortable-exfiltration) | CTF Competition | 2026-09-08 |
+| 5 | [The Gilded Ghost](https://writeup-cb7.pages.dev/#post/htb-2026/the-gilded-ghost) | CTF Competition | 2026-09-08 |
 
 </td>
 <td valign="top" width="50%">
@@ -48,15 +48,13 @@ Forensics Lead at BKSEC.
 
 | # | Name | Type | Date |
 |---|---|---|---|
-| 1 | [SaSync](https://writeup-cb7.pages.dev/#post/sherlock/sasync) | HTB Sherlock | 2026-10-25<sup>&#8224;</sup> |
-| 2 | [Pikaptcha](https://writeup-cb7.pages.dev/#post/sherlock/pikaptcha) | HTB Sherlock | 2026-10-23<sup>&#8224;</sup> |
-| 3 | [Kraken](https://writeup-cb7.pages.dev/#post/sherlock/kraken) | HTB Sherlock | 2026-10-22<sup>&#8224;</sup> |
-| 4 | [FortySeven-1](https://writeup-cb7.pages.dev/#post/sherlock/fortyseven-1) | HTB Sherlock | 2026-09-08<sup>&#8224;</sup> |
-| 5 | [Vantage](https://writeup-cb7.pages.dev/#post/sherlock/vantage) | HTB Sherlock | 2026-09-08<sup>&#8224;</sup> |
+| 1 | [SaSync](https://writeup-cb7.pages.dev/#post/sherlock/sasync) | HTB Sherlock | 2026-10-25 |
+| 2 | [Pikaptcha](https://writeup-cb7.pages.dev/#post/sherlock/pikaptcha) | HTB Sherlock | 2026-10-23 |
+| 3 | [Kraken](https://writeup-cb7.pages.dev/#post/sherlock/kraken) | HTB Sherlock | 2026-10-22 |
+| 4 | [FortySeven-1](https://writeup-cb7.pages.dev/#post/sherlock/fortyseven-1) | HTB Sherlock | 2026-09-08 |
+| 5 | [Vantage](https://writeup-cb7.pages.dev/#post/sherlock/vantage) | HTB Sherlock | 2026-09-08 |
 
 </td>
 </tr>
 </table>
-
-<sup>&#8224;</sup> Date first added to Git; it may differ from the writing date.
 <!-- BLOG-POSTS:END -->

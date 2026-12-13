@@ -33,14 +33,13 @@ async function main() {
     const rows = entries.map((p, i) => {
       const href = `${base.href.replace(/\/$/, '')}/#post/${encodeURIComponent(p.level)}/${encodeURIComponent(p.slug)}`;
       const kind = p.category === 'training' ? 'HTB Challenge' : p.level === 'sherlock' ? 'HTB Sherlock' : p.category === 'ctf-competitions' ? 'CTF Competition' : 'Post';
-      const date = /^\d{4}-\d{2}-\d{2}$/.test(p.date || '') ? `${p.date}${p.date_source === 'git-first-added' ? '<sup>&#8224;</sup>' : ''}` : '&#8212;';
+      const date = /^\d{4}-\d{2}-\d{2}$/.test(p.date || '') ? p.date : '&#8212;';
       return `| ${i + 1} | [${escape(p.title)}](${href}) | ${kind} | ${date} |`;
     });
     return `### ${title}\n\n| # | Name | Type | Date |\n|---|---|---|---|\n${rows.length ? rows.join('\n') : '|  | No entries yet |  |  |'}`;
   };
   const withoutDates = [...posts, ...htb].some(p => !/^\d{4}-\d{2}-\d{2}$/.test(p.date || ''));
-  const gitDates = [...posts, ...htb].some(p => p.date_source === 'git-first-added');
-  const section = `${START}\n<table>\n<tr>\n<td valign="top" width="50%">\n\n${table('Latest Posts', posts)}\n\n</td>\n<td valign="top" width="50%">\n\n${table('Latest HTB', htb)}\n\n</td>\n</tr>\n</table>${gitDates ? '\n\n<sup>&#8224;</sup> Date first added to Git; it may differ from the writing date.' : ''}${withoutDates ? '\n\nEntries without a date are listed alphabetically after dated entries.' : ''}\n${END}`;
+  const section = `${START}\n<table>\n<tr>\n<td valign="top" width="50%">\n\n${table('Latest Posts', posts)}\n\n</td>\n<td valign="top" width="50%">\n\n${table('Latest HTB', htb)}\n\n</td>\n</tr>\n</table>${withoutDates ? '\n\nEntries without a date are listed alphabetically after dated entries.' : ''}\n${END}`;
   const readme = fs.readFileSync(readmePath, 'utf8');
   const start = readme.indexOf(START), end = readme.indexOf(END);
   if (start < 0 || end < start || readme.indexOf(START, start + START.length) !== -1 || readme.indexOf(END, end + END.length) !== -1) throw new Error('README must contain exactly one matching pair of blog markers');
