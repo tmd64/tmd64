@@ -8,8 +8,6 @@ Cybersecurity student interested in digital forensics, incident response, and se
 ![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)
 ![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white)
 
-[![Profile views](https://hits.sh/github.com/tmd64.svg?style=for-the-badge&label=Total%20Views&color=2e91ba)](https://hits.sh/github.com/tmd64/)
-
 </div>
 
 ## About me
@@ -33,7 +31,11 @@ Interested in digital forensics, incident response, red teaming, and vulnerabili
 
 | # | Name | Type | Date |
 |---|---|---|---|
-| 1 | [Persistence Ubuntu](https://writeup-cb7.pages.dev/#post/persistence-ubuntu/persistence-ubuntu) | Post | 2026-04-22<sup>&#8224;</sup> |
+| 1 | [A malware situation](https://writeup-cb7.pages.dev/#post/ttv-bksec-2026/a_malware_situation) | CTF Competition | 2026-12-03<sup>&#8224;</sup> |
+| 2 | [Very Easy Memory Forensics](https://writeup-cb7.pages.dev/#post/ttv-bksec-2026/very-easy-memory-forensics) | CTF Competition | 2026-12-03<sup>&#8224;</sup> |
+| 3 | [Cache Me If U Can](https://writeup-cb7.pages.dev/#post/ttv-bksec-2026/cache_me_if_u_can) | CTF Competition | 2026-12-03<sup>&#8224;</sup> |
+| 4 | [COMfortable exfiltration](https://writeup-cb7.pages.dev/#post/htb-2026/COMfortable-exfiltration) | CTF Competition | 2026-09-08<sup>&#8224;</sup> |
+| 5 | [The Gilded Ghost](https://writeup-cb7.pages.dev/#post/htb-2026/the-gilded-ghost) | CTF Competition | 2026-09-08<sup>&#8224;</sup> |
 
 ### Latest HTB
 

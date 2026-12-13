@@ -26,13 +26,13 @@ async function main() {
   if (!Array.isArray(catalog)) throw new Error('Catalog must be an array');
   const eligible = catalog.filter(p => p && p.available !== false && !p.password_required && p.title && p.level && p.slug);
   const byDate = (a, b) => (b.first_added_at || b.date || '').localeCompare(a.first_added_at || a.date || '') || a.title.localeCompare(b.title, undefined, { numeric: true });
-  const posts = eligible.filter(p => p.type !== 'writeup').sort(byDate).slice(0, 5);
+  const posts = eligible.filter(p => p.type !== 'writeup' || p.category === 'ctf-competitions').sort(byDate).slice(0, 5);
   const htb = eligible.filter(p => p.type === 'writeup' && (p.category === 'training' || (p.category === 'task' && p.level === 'sherlock'))).sort(byDate).slice(0, 5);
   const escape = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\|/g, '&#124;').replace(/\[/g, '&#91;').replace(/\]/g, '&#93;');
   const table = (title, entries) => {
     const rows = entries.map((p, i) => {
       const href = `${base.href.replace(/\/$/, '')}/#post/${encodeURIComponent(p.level)}/${encodeURIComponent(p.slug)}`;
-      const kind = p.category === 'training' ? 'HTB Challenge' : p.level === 'sherlock' ? 'HTB Sherlock' : 'Post';
+      const kind = p.category === 'training' ? 'HTB Challenge' : p.level === 'sherlock' ? 'HTB Sherlock' : p.category === 'ctf-competitions' ? 'CTF Competition' : 'Post';
       const date = /^\d{4}-\d{2}-\d{2}$/.test(p.date || '') ? `${p.date}${p.date_source === 'git-first-added' ? '<sup>&#8224;</sup>' : ''}` : '&#8212;';
       return `| ${i + 1} | [${escape(p.title)}](${href}) | ${kind} | ${date} |`;
     });
