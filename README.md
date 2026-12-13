@@ -27,6 +27,10 @@ Interested in digital forensics, incident response, red teaming, and vulnerabili
 ## Latest Blog Posts
 
 <!-- BLOG-POSTS:START -->
+<table>
+<tr>
+<td valign="top" width="50%">
+
 ### Latest Posts
 
 | # | Name | Type | Date |
@@ -37,6 +41,9 @@ Interested in digital forensics, incident response, red teaming, and vulnerabili
 | 4 | [COMfortable exfiltration](https://writeup-cb7.pages.dev/#post/htb-2026/COMfortable-exfiltration) | CTF Competition | 2026-09-08<sup>&#8224;</sup> |
 | 5 | [The Gilded Ghost](https://writeup-cb7.pages.dev/#post/htb-2026/the-gilded-ghost) | CTF Competition | 2026-09-08<sup>&#8224;</sup> |
 
+</td>
+<td valign="top" width="50%">
+
 ### Latest HTB
 
 | # | Name | Type | Date |
@@ -46,6 +53,10 @@ Interested in digital forensics, incident response, red teaming, and vulnerabili
 | 3 | [Kraken](https://writeup-cb7.pages.dev/#post/sherlock/kraken) | HTB Sherlock | 2026-10-22<sup>&#8224;</sup> |
 | 4 | [FortySeven-1](https://writeup-cb7.pages.dev/#post/sherlock/fortyseven-1) | HTB Sherlock | 2026-09-08<sup>&#8224;</sup> |
 | 5 | [Vantage](https://writeup-cb7.pages.dev/#post/sherlock/vantage) | HTB Sherlock | 2026-09-08<sup>&#8224;</sup> |
+
+</td>
+</tr>
+</table>
 
 <sup>&#8224;</sup> Date first added to Git; it may differ from the writing date.
 <!-- BLOG-POSTS:END -->

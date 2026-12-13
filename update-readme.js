@@ -40,7 +40,7 @@ async function main() {
   };
   const withoutDates = [...posts, ...htb].some(p => !/^\d{4}-\d{2}-\d{2}$/.test(p.date || ''));
   const gitDates = [...posts, ...htb].some(p => p.date_source === 'git-first-added');
-  const section = `${START}\n${table('Latest Posts', posts)}\n\n${table('Latest HTB', htb)}${gitDates ? '\n\n<sup>&#8224;</sup> Date first added to Git; it may differ from the writing date.' : ''}${withoutDates ? '\n\nEntries without a date are listed alphabetically after dated entries.' : ''}\n${END}`;
+  const section = `${START}\n<table>\n<tr>\n<td valign="top" width="50%">\n\n${table('Latest Posts', posts)}\n\n</td>\n<td valign="top" width="50%">\n\n${table('Latest HTB', htb)}\n\n</td>\n</tr>\n</table>${gitDates ? '\n\n<sup>&#8224;</sup> Date first added to Git; it may differ from the writing date.' : ''}${withoutDates ? '\n\nEntries without a date are listed alphabetically after dated entries.' : ''}\n${END}`;
   const readme = fs.readFileSync(readmePath, 'utf8');
   const start = readme.indexOf(START), end = readme.indexOf(END);
   if (start < 0 || end < start || readme.indexOf(START, start + START.length) !== -1 || readme.indexOf(END, end + END.length) !== -1) throw new Error('README must contain exactly one matching pair of blog markers');
